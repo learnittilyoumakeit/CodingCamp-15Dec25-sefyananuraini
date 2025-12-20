@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sample HTML Page</title>
+    <title>Portfolio Website</title>
 
     <!-- CSS External -->
     <link rel="stylesheet" href="CSS\style.css"> 
@@ -12,13 +12,135 @@
 
 <body>
     <!-- Header Content -->
-    <header></header>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <div class="logo-circle">
+                    <span>SNA</span>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="profile.html">Our Profile</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#message">Message Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
     <!-- Main Content -->
-    <main></main>
+    <main>
+        <section class="hero">
+        <div class="container">
+            <h1 id="welcome-message">Hi, Guest! Welcome To The Website.</h1>
+            <p>Ini adalah website portfolio</p>
+        </div>
+        <div class="hero-placeholder">
+            <img src="https://preview.redd.it/aespa-dirty-work-logo-header-update-v0-foayb4l3ex4f1.jpg?width=640&crop=smart&auto=webp&s=9a757bcc441cf4039c8ee762185a1c58b306fbfa" alt="Dirty Work aespa logo" width="1400" height="400">
+        </div>
+    </section>
+
+    <section class="headquarter">
+        <div class="container">
+            <h2>Our Headquarter</h2>
+            <div class="locations">
+                <div class="location-item">
+                    <div class="location-circle">
+                        <img src="https://img.freepik.com/premium-vector/jakarta-capital-city-indonesia-icon_586739-6612.jpg" alt="Jakarta">
+                    </div>
+                    <p>Jakarta</p>
+                </div>
+                <div class="location-item">
+                    <div class="location-circle">
+                        <img src="https://www.shutterstock.com/image-vector/hand-drawn-indonesia-landmark-illustration-600nw-2556127183.jpg" alt="Bandung">
+                    </div>
+                    <p>Bandung</p>
+                </div>
+                <div class="location-item">
+                    <div class="location-circle">
+                        <img src="https://png.pngtree.com/png-vector/20221202/ourmid/pngtree-surabaya-monument-png-image_6495152.png" alt="Surabaya">
+                    </div>
+                    <p>Surabaya</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="message-section" id="message">
+        <div class="container">
+            <h2>Message Us</h2>
+            <div class="message-content">
+                <form id="messageForm" class="message-form">
+                    <div class="form-group">
+                        <label for="nama">Nama</label>
+                        <input type="text" id="nama" name="nama" placeholder="Nama">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Email">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Phone Number">
+                    </div>
+                    <div class="form-group">
+                        <label for="tanggalLahir">Tanggal Lahir</label>
+                        <input type="date" id="tanggalLahir" name="tanggalLahir">
+                    </div>
+                    <div class="form-group">
+                        <label>Jenis Kelamin</label>
+                        <div class="radio-group">
+                            <label>
+                                <input type="radio" name="jenisKelamin" value="Laki-Laki"> Laki-Laki
+                            </label>
+                            <label>
+                                <input type="radio" name="jenisKelamin" value="Perempuan"> Perempuan
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="pesan">Pesan</label>
+                        <textarea id="pesan" name="pesan" rows="5" placeholder="Pesan"></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Submit</button>
+                </form>
+
+                <div class="form-output">
+                    <div class="output-item">
+                        <strong>Current time :</strong> <span id="currentTime"></span>
+                    </div>
+                    <div class="output-item">
+                        <strong>Nama :</strong> <span id="outputNama">-</span>
+                    </div>
+                    <div class="output-item">
+                        <strong>Email :</strong> <span id="outputEmail">-</span>
+                    </div>
+                    <div class="output-item">
+                        <strong>Phone Number :</strong> <span id="outputPhone">-</span>
+                    </div>
+                    <div class="output-item">
+                        <strong>Tanggal Lahir :</strong> <span id="outputTanggalLahir">-</span>
+                    </div>
+                    <div class="output-item">
+                        <strong>Jenis Kelamin :</strong> <span id="outputJenisKelamin">-</span>
+                    </div>
+                    <div class="output-item">
+                        <strong>Pesan :</strong> <span id="outputPesan">-</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
 
     <!-- Footer Content -->
-    <footer></footer>
+    <footer>
+        <div class="container">
+            <p>Created By Sefyana</p>
+        </div>
+    </footer>
 
     <!-- JavaScript External -->
     <script src="JS\script.js"></script>
